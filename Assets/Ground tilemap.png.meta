@@ -1,0 +1,422 @@
+fileFormatVersion: 2
+guid: 5cc88168b64bb304db36ca0acdef4e5f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6430309967950385685
+    second: Ground tilemap_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ground tilemap_26
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 522
+        width: 70
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de90291b3a1081e4a9b15effdb03ac2a
+      internalID: -592088347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground tilemap_29
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 444
+        width: 70
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3f20d23e7e315e4aa0274931588dcf6
+      internalID: -1042543220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground tilemap_37
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 368
+        width: 70
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02c37b05019959544b92de3e9b3602c4
+      internalID: -129453619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground tilemap_39
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 522
+        width: 70
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76a25145af3f46346beb4de22b8668e4
+      internalID: -599153139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground tilemap_40
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 522
+        width: 70
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be98d0935c2e4fa40ad2c6329ba368bd
+      internalID: -172224349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground tilemap_43
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 213
+        width: 70
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fc57248f6b57ca41865f2943809a1d8
+      internalID: 1316945708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground tilemap_58
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 368
+        width: 70
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4e9721238a77e94e9992bb4ea78ac14
+      internalID: -1855642712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground tilemap_59
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 444
+        width: 70
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45f8c0d1fafc31046a052234f0fb3b4d
+      internalID: 1009050298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e60ccbd17e334d440b84b3a077d9edb9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":100.0,"y":100.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Ground tilemap_0: -6430309967950385685
+      Ground tilemap_1: -544592131
+      Ground tilemap_10: -182769835
+      Ground tilemap_11: 1760438520
+      Ground tilemap_12: 1889913089
+      Ground tilemap_13: 1826480973
+      Ground tilemap_14: 881950636
+      Ground tilemap_15: 1803596918
+      Ground tilemap_16: 1443783283
+      Ground tilemap_17: 944273092
+      Ground tilemap_18: -579830579
+      Ground tilemap_19: -1830266897
+      Ground tilemap_2: 1555731218
+      Ground tilemap_20: -1446774916
+      Ground tilemap_21: -1893046152
+      Ground tilemap_22: 832183031
+      Ground tilemap_23: -152721969
+      Ground tilemap_24: -393534587
+      Ground tilemap_25: 1977898842
+      Ground tilemap_26: -592088347
+      Ground tilemap_27: 491160650
+      Ground tilemap_28: -1786120048
+      Ground tilemap_29: -1042543220
+      Ground tilemap_3: -939351045
+      Ground tilemap_30: -1669976583
+      Ground tilemap_31: 710150595
+      Ground tilemap_32: -1389595941
+      Ground tilemap_33: 1300359747
+      Ground tilemap_34: -1423146623
+      Ground tilemap_35: 1416108348
+      Ground tilemap_36: 1961561459
+      Ground tilemap_37: -129453619
+      Ground tilemap_38: 1548949809
+      Ground tilemap_39: -599153139
+      Ground tilemap_4: -780817854
+      Ground tilemap_40: -172224349
+      Ground tilemap_41: 1404401200
+      Ground tilemap_42: 1036322841
+      Ground tilemap_43: 1316945708
+      Ground tilemap_44: -1800916963
+      Ground tilemap_45: 1052445422
+      Ground tilemap_46: 269747568
+      Ground tilemap_47: -1604845959
+      Ground tilemap_48: 1648756424
+      Ground tilemap_49: -1202435044
+      Ground tilemap_5: 1728662634
+      Ground tilemap_50: -1612568694
+      Ground tilemap_51: -1386985096
+      Ground tilemap_52: -2109963288
+      Ground tilemap_53: 1639075552
+      Ground tilemap_54: 208614777
+      Ground tilemap_55: 1753700400
+      Ground tilemap_56: 1853398146
+      Ground tilemap_57: 554023690
+      Ground tilemap_58: -1855642712
+      Ground tilemap_59: 1009050298
+      Ground tilemap_6: 1300679400
+      Ground tilemap_60: 1859288426
+      Ground tilemap_61: 865983058
+      Ground tilemap_62: 1914825476
+      Ground tilemap_63: 1912287219
+      Ground tilemap_64: -2126084466
+      Ground tilemap_65: -1086900767
+      Ground tilemap_66: 1978721199
+      Ground tilemap_67: 283939538
+      Ground tilemap_68: 699272964
+      Ground tilemap_69: 331303871
+      Ground tilemap_7: -114825621
+      Ground tilemap_70: -1162822826
+      Ground tilemap_71: -611688371
+      Ground tilemap_72: -1927661490
+      Ground tilemap_73: 690847372
+      Ground tilemap_74: -1881075978
+      Ground tilemap_75: 785455866
+      Ground tilemap_76: -1050078264
+      Ground tilemap_77: -1597208707
+      Ground tilemap_78: -753995903
+      Ground tilemap_79: 1686150874
+      Ground tilemap_8: 1581958020
+      Ground tilemap_80: 1246508944
+      Ground tilemap_81: 1723572189
+      Ground tilemap_82: -2067105973
+      Ground tilemap_83: 1708706078
+      Ground tilemap_84: 282871170
+      Ground tilemap_85: -150860042
+      Ground tilemap_86: 456661276
+      Ground tilemap_87: 1762814809
+      Ground tilemap_88: -2003930533
+      Ground tilemap_89: -838628268
+      Ground tilemap_9: 103335729
+      Ground tilemap_90: -296137753
+      Ground tilemap_91: -1361665935
+      Ground tilemap_92: -1524070045
+      Ground tilemap_93: 393725737
+      Ground tilemap_94: 295832129
+      Ground tilemap_95: 794860147
+      Ground tilemap_96: 605984619
+      Ground tilemap_97: 956800482
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
